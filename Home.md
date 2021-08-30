@@ -1,4 +1,17 @@
-Programação Orientada a Objetos
+**Atividade Avaliativa da disciplina Programação Orientada a Objetos, ministrada pela professora Cledja Rolim.**
+
+**Dupla: Guilherme de Jesus Vieira, Eduardo Lúcio de Queiroz**
+
+**Turma 922 - 2º ano de Informática Vespertino, Instituto Federal de Alagoas - Campus Arapiraca**
+
+
+_Entregue em 29 de Agosto de 2021_
+
+.
+.
+.
+.
+
 Dada a seguinte situação:
 
 O Escritório Advogados S.A. trabalham cerca de 25 advogados, de diversas especialidades. Há uma
